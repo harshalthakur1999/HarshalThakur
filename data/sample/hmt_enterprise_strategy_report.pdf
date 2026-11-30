@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 817 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+15 TL
+(HMT ENTERPRISE AI INTELLIGENCE & DECISION PLATFORM) Tj T*
+(FY 2026 Financial Performance & Strategic AI Outlook Report) Tj T*
+() Tj T*
+(1. Executive Financial Summary) Tj T*
+(HMT Enterprise recorded 24.8% year-over-year revenue acceleration across) Tj T*
+(North America, India, and APAC regions. GenAI Copilot and ML Ops Platform) Tj T*
+(led gross margin expansion with average operating margins reaching 37.4%.) Tj T*
+(Enterprise segment accounts contribute 54% of recurring annual revenue.) Tj T*
+() Tj T*
+(2. Customer Retention & Risk Findings) Tj T*
+(Customers opening more than 6 support tickets per quarter show a 3.2x) Tj T*
+(higher churn probability when tenure is under 12 months. Proactive) Tj T*
+(onboarding and automated RAG self-service reduced ticket load by 28%.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 699 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+15 TL
+(3. AI/ML & Generative AI Investment Roadmap) Tj T*
+(Key strategic priorities for Q1-Q4:) Tj T*
+(- Deploy LangGraph multi-agent workflows for automated financial variance triage.) Tj T*
+(- Scale PyTorch deep learning revenue forecasting across regional P&L units.) Tj T*
+(- Expand ChromaDB and FAISS semantic search across compliance and audit PDFs.) Tj T*
+(- Enforce continuous model evaluation covering F1, ROC-AUC, RMSE, and RAG grounding.) Tj T*
+() Tj T*
+(4. Decision Recommendations) Tj T*
+(Reallocate 15% of low-ROI SMB ad spend toward Enterprise AI Cloud Suite renewals.) Tj T*
+(Prioritize APAC and India mid-market expansion where LTV/CAC exceeds 4.6x.) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000001059 00000 n 
+0000001185 00000 n 
+0000001935 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2061
+%%EOF

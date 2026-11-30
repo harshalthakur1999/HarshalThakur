@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+
+# Storage & Runtime Artifacts
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/chroma/*
+!storage/chroma/.gitkeep
+models/*.pt
+models/*.joblib
+models/*.json
+logs/
+
+# Frontend
+frontend/node_modules/
+frontend/.vite/
